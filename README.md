@@ -104,12 +104,12 @@ Waveshare Pico-LCD-1.8
 USB kabel
 50 Kč
 Powerbanka
-300 Kč
+300 kč
 Celkem
 800 Kč
 Poznámka: Jedná se o orientační rozpočet, nikoliv o ověřené účtenkové ceny. Powerbanka a USB kabel mohou být již dostupné, takže skutečné dodatečné náklady mohou být nižší.
 Použití API Football-data.org je závislé na podmínkách a limitech zvoleného tarifu. Při vývoji jsem využíval jeho dostupné rozhraní.
-8. Současný stav projektu
+9. Současný stav projektu
 V současnosti je funkční základní verze fotbalového informačního displeje.
 Zařízení dokáže:
 Připojit se k Wi-Fi.
@@ -120,7 +120,7 @@ Automaticky přepínat jednotlivé obrazovky.
 Obnovovat data každou hodinu.
 Zobrazovat klubová loga uložená v zařízení.
 Projekt je naprogramovaný v MicroPythonu a spouští se automaticky po zapnutí Raspberry Pi Pico.
-9. Možná budoucí vylepšení
+10. Možná budoucí vylepšení
 Do budoucna bych chtěl projekt dále rozšířit například o:
 Přidání dalších fotbalových soutěží.
 Zlepšení grafického vzhledu a čitelnosti displeje.
@@ -128,12 +128,12 @@ Větší klubová loga.
 Zobrazování dalších statistik týmů.
 Zobrazení nadcházejících zápasů.
 Vylepšení úspory energie při napájení z powerbanky.
-10. Použité zdroje
+11. Použité zdroje
 Raspberry Pi – dokumentace Raspberry Pi Pico: https://www.raspberrypi.com/documentation/microcontrollers/
 MicroPython – oficiální dokumentace: https://docs.micropython.org/
 Thonny IDE – oficiální stránky: https://thonny.org/
 Football-data.org – API a dokumentace: https://www.football-data.org/documentation/quickstart
 Waveshare – stránky výrobce a dokumentace displeje: https://www.waveshare.com/
-11. Poděkování
+12. Poděkování
 Při realizaci projektu jsem využíval pomoc AI asistenta ChatGPT při řešení programovacích problémů, návrhu grafiky a úpravách zdrojového kódu.
 Vlastní realizace zahrnovala sestavení zařízení, nastavení hardwaru, testování displeje, přípravu dat, tvorbu a úpravy programu a řešení problémů během vývoje.
