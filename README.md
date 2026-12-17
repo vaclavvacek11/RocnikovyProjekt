@@ -130,11 +130,8 @@ Zobrazení nadcházejících zápasů.
 Vylepšení úspory energie při napájení z powerbanky.
 11. Použité zdroje
 KONTAKT’S. Installing MicroPython on RPi Pico 2 W | Download, Flash, and Program in Thonny IDE! [online]. YouTube, 12. 3. 2025. Dostupné z: https://www.youtube.com/watch?v=Vb35xoWKr1M [cit. 17. 12. 2026].
-
 RONSTECHHUB. Raspberry Pi Pico 2W Setup | MicroPython | Circuit Python | Thonny IDE | 2026 [online]. YouTube, 17. 2. 2025. Dostupné z: https://www.youtube.com/watch?v=3qTxBXVQ4yo [cit. 17. 12. 2026].
-
-OPENAI. ChatGPT [online]. Dostupné z: https://chatgpt.com/ [cit. 17. 12. 2026].
-Využito jako pomocný nástroj při tvorbě programu, řešení problémů a přípravě dokumentace.
+OPENAI. ChatGPT [online]. Dostupné z: https://chatgpt.com/ [cit. 17. 12. 2026].Využito jako pomocný nástroj při tvorbě programu, řešení problémů a přípravě dokumentace.
 Football-data.org – API a dokumentace: https://www.football-data.org/documentation/quickstart
 Waveshare – stránky výrobce a dokumentace displeje: https://www.waveshare.com/
 13. Poděkování
