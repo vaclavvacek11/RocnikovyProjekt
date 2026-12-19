@@ -1,3 +1,8 @@
+  H H  �� �Exif  MM *                  V       ^(              �i       f       H      H    �     0221�     �     0100�       �      Р      ��              ��(ICC_PROFILE   appl   mntrRGB XYZ �        acspAPPL    APPL                  ��     �-appl                                               
+desc   �   0cprt  ,   Pwtpt  |   rXYZ  �   gXYZ  �   bXYZ  �   rTRC  �    chad  �   ,bTRC  �    gTRC  �    mluc          enUS       D i s p l a y   P 3mluc          enUS   4    C o p y r i g h t   A p p l e   I n c . ,   2 0 2 2XYZ       ��     �,XYZ       ��  =�����XYZ       J�  �7  
+�XYZ       (8    ȹpara        ff  �  
+Y  �  
+[sf32     B  ����&
 # RocnikovyProjekt
 Fotbalový informační displej s Raspberry Pi Pico 2 W, který zobrazuje výsledky a tabulky fotbalových soutěží.
 Fotbalový informační displej s Raspberry Pi Pico 2 W
